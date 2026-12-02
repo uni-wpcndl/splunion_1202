@@ -20,7 +20,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="국공노, 왜 지금 공노총 탈퇴를 검토해야 하는가? 임시대의원대회 설명자료">
 <meta name="twitter:card" content="summary_large_image">
-<script>document.documentElement.classList.add('js');</script>
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__splu)document.documentElement.classList.add('no-motion')},3000);</script>
 <style>
 :root{
   --slu-blue:#2062AF;--slu-orange:#F58220;--slu-green:#3CAF47;
@@ -56,7 +56,7 @@ ol,ul{list-style:none}
 .progress span{display:block;height:100%;background:var(--slu-blue);transform-origin:left;transform:scaleX(0)}
 
 /* menu sheet */
-.menu{position:fixed;inset:0;z-index:60;background:#fff;overflow:auto;padding:0 var(--gutter) 48px;display:none}
+.menu{position:fixed;top:0;right:0;bottom:0;left:0;z-index:60;background:#fff;overflow:auto;padding:0 var(--gutter) 48px;display:none}
 .menu.open{display:block}
 .menu-in{max-width:var(--col);margin:0 auto}
 .menu-top{height:var(--header);display:flex;align-items:center;justify-content:space-between;margin-right:-10px}
@@ -96,7 +96,7 @@ h1 em{font-style:normal;color:var(--slu-blue);display:block}
 .cover .body{margin-top:26px;max-width:26em}
 .meta{margin-top:22px;font-size:14px;color:var(--text-muted);display:flex;flex-wrap:wrap;gap:6px 14px}
 .hero-art{margin:clamp(24px,6vw,40px) calc(var(--gutter) * -1) 0;position:relative;height:clamp(300px,82vw,420px)}
-.hero-art svg{position:absolute;inset:0;width:100%;height:100%}
+.hero-art svg{position:absolute;top:0;left:0;width:100%;height:100%}
 .cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;color:var(--slu-blue);text-decoration:none}
 .cue svg{position:static;width:20px;height:20px;animation:nudge 2.4s ease-in-out infinite}
 @keyframes nudge{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
@@ -218,7 +218,7 @@ details[open]>summary::after{content:"\2212"}
 
 /* closing */
 .sunrise{position:relative;color:#fff;margin-top:56px;margin-left:calc(var(--gutter) * -1);margin-right:calc(var(--gutter) * -1);height:clamp(260px,70vw,340px);overflow:hidden}
-.sunrise svg{position:absolute;inset:0;width:100%;height:100%}
+.sunrise svg{position:absolute;top:0;left:0;width:100%;height:100%}
 .sunrise p{position:absolute;left:var(--gutter);right:var(--gutter);top:34px;max-width:var(--col);margin:0 auto;font-size:clamp(24px,6.6vw,30px);line-height:1.35;font-weight:800;letter-spacing:-.035em;text-shadow:0 1px 12px rgba(10,40,90,.35)}
 .links li{border-top:1px solid var(--border-light)}
 .links li:last-child{border-bottom:1px solid var(--border-light)}
@@ -242,6 +242,12 @@ details[open]>summary::after{content:"\2212"}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .js .reveal,.js .bar>div{opacity:1!important;transform:none!important}
+.js .reveal,.js .stg>li,.js .trw .tr,.js .hero-art{opacity:1!important;transform:none!important}
+.js .bar{-webkit-clip-path:none!important;clip-path:none!important}
+.js .tl.stg>li::before,.js .tl.stg>li::after,.js .steps.stg>li::before,.js .steps.stg>li::after,.js .pts.stg .ico{transform:none!important}
+.js .lead em{color:var(--slu-blue)!important}
+.js .stk{height:auto!important}.js .stk-in{position:static!important}.js .stk .lv{opacity:1!important;transform:none!important}
+.js .sun-svg{transform:none!important}
 }
 
 .brand img{height:38px;width:auto;display:block}
@@ -284,6 +290,56 @@ details[open]>summary::after{content:"\2212"}
 .sunrise p{font-size:clamp(20px,5.6vw,26px)!important;text-wrap:balance}
 .sub+.cmp{margin-top:0}
 @media (min-width:700px){.endlogo img{width:320px}}
+/* ===== SPLU Premium Interactive V3.0 — motion layer (content/layout unchanged) ===== */
+:root{--ease:cubic-bezier(.22,.61,.36,1)}
+/* Fade Up (+ batch stagger via --d) */
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease) var(--d,0ms),transform .7s var(--ease) var(--d,0ms)}
+/* Stagger lists */
+.js .stg>li{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease) var(--d,0ms),transform .7s var(--ease) var(--d,0ms)}
+.js .stg>li.in{opacity:1;transform:none}
+.js .pts.stg .ico{transform:scale(.8);transition:transform .6s var(--ease) calc(var(--d,0ms) + 100ms)}
+.js .pts.stg>li.in .ico{transform:none}
+/* Timeline: connector line grows, dot pops */
+.js .tl.stg>li::before{transform-origin:top;transform:scaleY(0);transition:transform .7s var(--ease) calc(var(--d,0ms) + 200ms)}
+.js .tl.stg>li.in::before{transform:none}
+.js .tl.stg>li::after{transform:scale(0);transition:transform .5s var(--ease) var(--d,0ms)}
+.js .tl.stg>li.in::after{transform:none}
+.js .steps.stg>li::before{transform:scale(.6);transition:transform .5s var(--ease) var(--d,0ms)}
+.js .steps.stg>li.in::before{transform:none}
+.js .steps.stg>li::after{transform-origin:top;transform:scaleY(0);transition:transform .7s var(--ease) calc(var(--d,0ms) + 200ms)}
+.js .steps.stg>li.in::after{transform:none}
+/* Text reveal: line by line */
+.tr{display:block}
+.js .trw .tr{opacity:0;transform:translateY(20px);transition:opacity .8s var(--ease) calc(var(--i,0)*160ms + 80ms),transform .8s var(--ease) calc(var(--i,0)*160ms + 80ms)}
+.js .trw.in .tr{opacity:1;transform:none}
+.lead em{transition:color .8s ease .3s}
+.js .lead:not(.in) em{color:var(--text-primary)}
+/* Graph reveal: fill left→right without squeezing labels */
+.js .bar>div{transform:none;transition:none}
+.js .bar{-webkit-clip-path:inset(0 100% 0 0);clip-path:inset(0 100% 0 0);transition:clip-path .8s var(--ease) var(--d,0ms),-webkit-clip-path .8s var(--ease) var(--d,0ms)}
+.js .bar.in{-webkit-clip-path:inset(0 0 0 0);clip-path:inset(0 0 0 0)}
+/* Cover art: gentle scale-in */
+.js .hero-art{opacity:0;transform:scale(1.06);transform-origin:50% 100%;transition:opacity .8s var(--ease) .1s,transform .8s var(--ease) .1s}
+.js .hero-art.in{opacity:1;transform:none}
+.px{will-change:transform}
+.sun-svg{transform-origin:50% 100%;will-change:transform}
+/* Sticky scroll (section 04 org chart) */
+.stk{position:relative}
+.js .stk{height:calc(340px + 150vh)}
+.js .stk-in{position:-webkit-sticky;position:sticky;top:72px}
+.js .stk .lv{opacity:0;transform:translateY(8px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.js .stk .lv.on{opacity:1;transform:none}
+.cap span{transition:color .4s ease}
+.js .cap span.cur{color:var(--slu-blue);font-weight:800}
+@media (max-height:520px){.js .stk{height:auto}.js .stk-in{position:static}.js .stk .lv{opacity:1;transform:none}}
+/* Details: JS animates height; chevron stays */
+details[open]>.ans{will-change:height}
+.no-motion .reveal,.no-motion .stg>li,.no-motion .trw .tr,.no-motion .hero-art{opacity:1!important;transform:none!important}
+.no-motion .bar{-webkit-clip-path:none!important;clip-path:none!important}
+.no-motion .tl.stg>li::before,.no-motion .tl.stg>li::after,.no-motion .steps.stg>li::before,.no-motion .steps.stg>li::after,.no-motion .pts.stg .ico{transform:none!important}
+.no-motion .lead em{color:var(--slu-blue)!important}
+.no-motion .stk{height:auto!important}.no-motion .stk-in{position:static!important}.no-motion .stk .lv{opacity:1!important;transform:none!important}
+.no-motion .sun-svg{transform:none!important}
 </style>
 </head>
 <body>
@@ -314,7 +370,7 @@ details[open]>summary::after{content:"\2212"}
 <section class="cover" id="top" aria-labelledby="t01">
   <div class="wrap">
     <p class="kicker reveal">임시대의원대회 설명자료</p>
-    <h1 id="t01" class="reveal">국공노, 왜 지금<em>공노총 탈퇴를 검토해야 하는가?</em></h1>
+    <h1 id="t01" class="trw"><span class="tr" style="--i:0">국공노, 왜 지금</span><em class="tr" style="--i:1">공노총 탈퇴를 검토해야 하는가?</em></h1>
     <p class="body reveal">국가직 현안 해결을 위한 연합단체 역할의 재점검</p>
   </div>
   <div class="hero-art" aria-hidden="true">
@@ -327,12 +383,9 @@ details[open]>summary::after{content:"\2212"}
 <linearGradient id="hfade" x1="0" y1="0" x2="0" y2="1"><stop offset=".0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>
 <linearGradient id="hhl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 </defs>
-<path d="M-40 250 C 80 130, 250 120, 400 190 S 690 300, 850 120 L850 250 C 700 430, 540 380, 400 320 S 110 270, -40 400 Z" fill="url(#hb1)"/>
-<path d="M-40 330 C 110 230, 280 250, 430 320 S 700 420, 850 270 L850 360 C 720 500, 540 470, 410 410 S 120 360, -40 470 Z" fill="url(#hb2)"/>
-<path d="M-40 150 C 60 110, 170 130, 270 190 L270 232 C 170 176, 60 160, -40 196 Z" fill="url(#hgr)" opacity=".9"/>
-<path d="M430 140 C 540 70, 700 80, 850 24 L850 70 C 720 130, 580 128, 470 176 Z" fill="url(#hor)"/>
-<path d="M-40 262 C 80 150, 250 142, 400 208 S 690 312, 850 140" fill="none" stroke="url(#hhl)" stroke-width="2" vector-effect="non-scaling-stroke"/>
-<path d="M-40 340 C 110 245, 280 262, 430 330 S 700 430, 850 290" fill="none" stroke="url(#hhl)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+<g class="px" data-px="a"><path d="M-40 250 C 80 130, 250 120, 400 190 S 690 300, 850 120 L850 250 C 700 430, 540 380, 400 320 S 110 270, -40 400 Z" fill="url(#hb1)"/><path d="M-40 262 C 80 150, 250 142, 400 208 S 690 312, 850 140" fill="none" stroke="url(#hhl)" stroke-width="2" vector-effect="non-scaling-stroke"/></g>
+<g class="px" data-px="b"><path d="M-40 330 C 110 230, 280 250, 430 320 S 700 420, 850 270 L850 360 C 720 500, 540 470, 410 410 S 120 360, -40 470 Z" fill="url(#hb2)"/><path d="M-40 340 C 110 245, 280 262, 430 330 S 700 430, 850 290" fill="none" stroke="url(#hhl)" stroke-width="1.5" vector-effect="non-scaling-stroke"/></g>
+<g class="px" data-px="c"><path d="M-40 150 C 60 110, 170 130, 270 190 L270 232 C 170 176, 60 160, -40 196 Z" fill="url(#hgr)" opacity=".9"/><path d="M430 140 C 540 70, 700 80, 850 24 L850 70 C 720 130, 580 128, 470 176 Z" fill="url(#hor)"/></g>
 <rect x="0" y="330" width="800" height="130" fill="url(#hfade)"/>
 </svg>
     <a class="cue" href="#s02" aria-label="아래로 스크롤"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
@@ -345,9 +398,9 @@ details[open]>summary::after{content:"\2212"}
     <span class="num">02</span>
     <h2 id="t02" class="reveal">이번 대의원대회에서는 무엇을 결정하나요?</h2>
     <p class="lead reveal">이번에는 <em>공노총 탈퇴 여부</em>를 판단합니다.</p>
-    <ul class="pl mt40">
-      <li class="reveal"><span class="tag">이번에 결정</span><h3 style="color:var(--slu-blue)">공노총 탈퇴 여부</h3><p>현재 연합체계의 유지 여부를 판단합니다.</p></li>
-      <li class="reveal"><span class="tag gr">향후 결정</span><h3>탈퇴 가결 시 독립 운영 및 협상</h3><p>협의 결과에 따라 가입 여부는 별도로 의결합니다.</p></li>
+    <ul class="pl mt40 stg">
+      <li><span class="tag">이번에 결정</span><h3 style="color:var(--slu-blue)">공노총 탈퇴 여부</h3><p>현재 연합체계의 유지 여부를 판단합니다.</p></li>
+      <li><span class="tag gr">향후 결정</span><h3>탈퇴 가결 시 독립 운영 및 협상</h3><p>협의 결과에 따라 가입 여부는 별도로 의결합니다.</p></li>
     </ul>
     <p class="notice strong reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2062AF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span><strong>이번 안건은 특정 연합단체 가입을 결정하는 안건이 아닙니다.</strong></span></p>
     <nav class="toc reveal" aria-label="본문 목차">
@@ -381,12 +434,12 @@ details[open]>summary::after{content:"\2212"}
     <span class="num">04</span>
     <h2 id="t04" class="reveal">연합단체란 무엇인가요?</h2>
     <p class="lead reveal">연합단체는 개별 노동조합의 <em>한계를 넘어서는 역할</em>을 해야 합니다.</p>
-    <figure class="fig reveal"><svg viewBox="0 0 348 290" role="img" aria-labelledby="fdT fdD"><title id="fdT">연합단체 조직도</title><desc id="fdD">연합단체 아래에 A·B·C 노조가 있고, 각 노조 아래에 지부, 그 아래에 조합원이 있습니다.</desc><path d="M174 52 V92 M58 92 H290" stroke="#B8C6D8" stroke-width="2" fill="none"/><path d="M58 92 V112 M58 148 V178 M58 214 V244" stroke="#B8C6D8" stroke-width="2" fill="none"/><path d="M174 92 V112 M174 148 V178 M174 214 V244" stroke="#B8C6D8" stroke-width="2" fill="none"/><path d="M290 92 V112 M290 148 V178 M290 214 V244" stroke="#B8C6D8" stroke-width="2" fill="none"/><rect x="99.0" y="8.0" width="150" height="44" rx="22.0" fill="#2062AF"/><text x="174" y="35.5" text-anchor="middle" font-size="19" font-weight="800" fill="#fff" letter-spacing="-0.3">연합단체</text><rect x="10.0" y="112.0" width="96" height="36" rx="18.0" fill="#EDF3FA"/><text x="58" y="135.5" text-anchor="middle" font-size="16" font-weight="800" fill="#2062AF" letter-spacing="-0.3">A 노조</text><rect x="10.0" y="178.0" width="96" height="36" rx="18.0" fill="#DCE8F5"/><text x="58" y="201.5" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1D1F" letter-spacing="-0.3">a 지부</text><rect x="10.0" y="244.0" width="96" height="36" rx="18.0" fill="#F0F0F3"/><text x="58" y="267.5" text-anchor="middle" font-size="16" font-weight="700" fill="#515154" letter-spacing="-0.3">조합원</text><rect x="126.0" y="112.0" width="96" height="36" rx="18.0" fill="#EDF3FA"/><text x="174" y="135.5" text-anchor="middle" font-size="16" font-weight="800" fill="#2062AF" letter-spacing="-0.3">B 노조</text><rect x="126.0" y="178.0" width="96" height="36" rx="18.0" fill="#DCE8F5"/><text x="174" y="201.5" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1D1F" letter-spacing="-0.3">b 지부</text><rect x="126.0" y="244.0" width="96" height="36" rx="18.0" fill="#F0F0F3"/><text x="174" y="267.5" text-anchor="middle" font-size="16" font-weight="700" fill="#515154" letter-spacing="-0.3">조합원</text><rect x="242.0" y="112.0" width="96" height="36" rx="18.0" fill="#EDF3FA"/><text x="290" y="135.5" text-anchor="middle" font-size="16" font-weight="800" fill="#2062AF" letter-spacing="-0.3">C 노조</text><rect x="242.0" y="178.0" width="96" height="36" rx="18.0" fill="#DCE8F5"/><text x="290" y="201.5" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1D1F" letter-spacing="-0.3">c 지부</text><rect x="242.0" y="244.0" width="96" height="36" rx="18.0" fill="#F0F0F3"/><text x="290" y="267.5" text-anchor="middle" font-size="16" font-weight="700" fill="#515154" letter-spacing="-0.3">조합원</text></svg><figcaption class="small" style="margin-top:14px">연합단체 → 노조 → 지부 → 조합원</figcaption></figure>
+    <div class="stk" id="stk"><div class="stk-in"><figure class="fig"><svg viewBox="0 0 348 290" role="img" aria-labelledby="fdT fdD"><title id="fdT">연합단체 조직도</title><desc id="fdD">연합단체 아래에 A·B·C 노조가 있고, 각 노조 아래에 지부, 그 아래에 조합원이 있습니다.</desc><g class="lv" data-s="1"><rect x="99.0" y="8.0" width="150" height="44" rx="22.0" fill="#2062AF"/><text x="174" y="35.5" text-anchor="middle" font-size="19" font-weight="800" fill="#fff" letter-spacing="-0.3">연합단체</text></g><g class="lv" data-s="2"><path d="M174 52 V92 M58 92 H290" stroke="#B8C6D8" stroke-width="2" fill="none"/><path d="M58 92 V112" stroke="#B8C6D8" stroke-width="2" fill="none"/><path d="M174 92 V112" stroke="#B8C6D8" stroke-width="2" fill="none"/><path d="M290 92 V112" stroke="#B8C6D8" stroke-width="2" fill="none"/><rect x="10.0" y="112.0" width="96" height="36" rx="18.0" fill="#EDF3FA"/><text x="58" y="135.5" text-anchor="middle" font-size="16" font-weight="800" fill="#2062AF" letter-spacing="-0.3">A 노조</text><rect x="126.0" y="112.0" width="96" height="36" rx="18.0" fill="#EDF3FA"/><text x="174" y="135.5" text-anchor="middle" font-size="16" font-weight="800" fill="#2062AF" letter-spacing="-0.3">B 노조</text><rect x="242.0" y="112.0" width="96" height="36" rx="18.0" fill="#EDF3FA"/><text x="290" y="135.5" text-anchor="middle" font-size="16" font-weight="800" fill="#2062AF" letter-spacing="-0.3">C 노조</text></g><g class="lv" data-s="3"><path d="M58 148 V178" stroke="#B8C6D8" stroke-width="2" fill="none"/><path d="M174 148 V178" stroke="#B8C6D8" stroke-width="2" fill="none"/><path d="M290 148 V178" stroke="#B8C6D8" stroke-width="2" fill="none"/><rect x="10.0" y="178.0" width="96" height="36" rx="18.0" fill="#DCE8F5"/><text x="58" y="201.5" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1D1F" letter-spacing="-0.3">a 지부</text><rect x="126.0" y="178.0" width="96" height="36" rx="18.0" fill="#DCE8F5"/><text x="174" y="201.5" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1D1F" letter-spacing="-0.3">b 지부</text><rect x="242.0" y="178.0" width="96" height="36" rx="18.0" fill="#DCE8F5"/><text x="290" y="201.5" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1D1F" letter-spacing="-0.3">c 지부</text></g><g class="lv" data-s="4"><path d="M58 214 V244" stroke="#B8C6D8" stroke-width="2" fill="none"/><path d="M174 214 V244" stroke="#B8C6D8" stroke-width="2" fill="none"/><path d="M290 214 V244" stroke="#B8C6D8" stroke-width="2" fill="none"/><rect x="10.0" y="244.0" width="96" height="36" rx="18.0" fill="#F0F0F3"/><text x="58" y="267.5" text-anchor="middle" font-size="16" font-weight="700" fill="#515154" letter-spacing="-0.3">조합원</text><rect x="126.0" y="244.0" width="96" height="36" rx="18.0" fill="#F0F0F3"/><text x="174" y="267.5" text-anchor="middle" font-size="16" font-weight="700" fill="#515154" letter-spacing="-0.3">조합원</text><rect x="242.0" y="244.0" width="96" height="36" rx="18.0" fill="#F0F0F3"/><text x="290" y="267.5" text-anchor="middle" font-size="16" font-weight="700" fill="#515154" letter-spacing="-0.3">조합원</text></g></svg><figcaption class="small cap" style="margin-top:14px"><span data-s="1">연합단체</span> → <span data-s="2">노조</span> → <span data-s="3">지부</span> → <span data-s="4">조합원</span></figcaption></figure></div></div>
     <h3 class="sub">연합단체의 역할</h3>
-    <ul class="pl">
-      <li class="reveal"><p>정부와 협상할 때 공동의 목소리 전달</p></li>
-      <li class="reveal"><p>개별 노조가 풀기 어려운 현안 공동 대응</p></li>
-      <li class="reveal"><p>법률·교육 등 지원 및 비용 분담</p></li>
+    <ul class="pl stg">
+      <li><p>정부와 협상할 때 공동의 목소리 전달</p></li>
+      <li><p>개별 노조가 풀기 어려운 현안 공동 대응</p></li>
+      <li><p>법률·교육 등 지원 및 비용 분담</p></li>
     </ul>
     <p class="body reveal mt24">핵심은 개별 노동조합을 넘어서는 공동의 대응력입니다.</p>
   </div>
@@ -401,10 +454,10 @@ details[open]>summary::after{content:"\2212"}
     <figure class="fig reveal"><svg viewBox="0 0 348 236" role="img" aria-labelledby="chT chD"><title id="chT">연합단체 구조와 분담금 흐름</title><desc id="chD">대한민국공무원노동조합총연맹(공노총), 국가공무원노동조합(국공노), 각 부처·기관 지부, 조합원 순서로 연결됩니다.</desc><circle cx="7" cy="26" r="5" fill="#9AA3AE"/><text x="26" y="32" font-size="18" font-weight="700" fill="#1D1D1F" letter-spacing="-0.4">공노총</text><text x="26" y="52" font-size="13" font-weight="500" fill="#515154" letter-spacing="-0.4">대한민국공무원노동조합총연맹</text><path d="M7 38 V84" stroke="#B8C6D8" stroke-width="2"/><circle cx="7" cy="96" r="7" fill="#2062AF"/><text x="26" y="102" font-size="18" font-weight="800" fill="#2062AF" letter-spacing="-0.4">국공노</text><text x="26" y="122" font-size="13" font-weight="500" fill="#515154" letter-spacing="-0.4">국가공무원노동조합</text><path d="M7 108 V154" stroke="#B8C6D8" stroke-width="2"/><circle cx="7" cy="166" r="5" fill="#9AA3AE"/><text x="26" y="172" font-size="18" font-weight="700" fill="#1D1D1F" letter-spacing="-0.4">각 부처·기관 지부</text><path d="M7 178 V224" stroke="#B8C6D8" stroke-width="2"/><circle cx="7" cy="236" r="5" fill="#9AA3AE"/><text x="26" y="242" font-size="18" font-weight="700" fill="#1D1D1F" letter-spacing="-0.4">나 (조합원)</text></svg></figure>
     <h3 class="sub">월 5,000원 분담금 배분</h3>
     <div class="cmp">
-      <div class="bar" role="img" aria-label="월 5,000원 분담금 배분: 공노총 1,500원, 국공노 3,500원"><div class="a" style="width:30%">1,500원</div><div class="b" style="width:70%">3,500원</div></div>
+      <div class="bar" role="img" aria-label="월 5,000원 분담금 배분: 공노총 1,500원, 국공노 3,500원"><div class="a" style="width:30%"><span data-count="1500" data-sep="1">1,500</span>원</div><div class="b" style="width:70%"><span data-count="3500" data-sep="1">3,500</span>원</div></div>
       <p class="legend" aria-label="범례"><span><i style="background:var(--slu-blue)"></i>공노총</span><span><i style="background:var(--chart-secondary)"></i>국공노</span></p>
     </div>
-    <p class="big reveal">연 4.3억<small>원</small></p>
+    <p class="big reveal">연 <span data-count="4.3" data-dec="1">4.3</span>억<small>원</small></p>
     <p class="reveal" style="font-size:18px;line-height:1.55;color:var(--text-secondary);font-weight:600">국공노가 공노총에 납부하는 연간 금액</p>
     <p class="lead reveal mt40" style="font-size:clamp(19px,5vw,22px)">우리가 내는 조합비는 국가직 현안 해결을 위해 충분히 활용되고 있을까요?</p>
   </div>
@@ -416,11 +469,11 @@ details[open]>summary::after{content:"\2212"}
     <span class="num">06</span>
     <h2 id="t06" class="reveal">국가직의 숙제는 왜 여전히 남아 있나요?</h2>
     <p class="lead reveal">국가직·지방직 간 격차와 부처별 현안은 <em>연합단체의 실질적 대응</em>이 필요합니다.</p>
-    <ul class="pts mt40">
-      <li class="reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>근무시간면제제도</h3><p>국가직에 실효성 있게 적용되도록 제도 개선이 필요합니다.</p></div></li>
-      <li class="reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span><div><h3>공제회</h3><p>국가직 공무원의 가입 기회 확대가 필요합니다.</p></div></li>
-      <li class="reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg></span><div><h3>복지포인트</h3><p>국가직·지방직 간 복지 격차 해소가 필요합니다.</p></div></li>
-      <li class="reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></svg></span><div><h3>부처별 현안</h3><p>각 부처·기관의 특성에 따른 다양한 현안과 해결해야 할 과제가 있습니다.</p></div></li>
+    <ul class="pts mt40 stg">
+      <li><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>근무시간면제제도</h3><p>국가직에 실효성 있게 적용되도록 제도 개선이 필요합니다.</p></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span><div><h3>공제회</h3><p>국가직 공무원의 가입 기회 확대가 필요합니다.</p></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg></span><div><h3>복지포인트</h3><p>국가직·지방직 간 복지 격차 해소가 필요합니다.</p></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></svg></span><div><h3>부처별 현안</h3><p>각 부처·기관의 특성에 따른 다양한 현안과 해결해야 할 과제가 있습니다.</p></div></li>
     </ul>
     <div class="delta reveal"><p><span class="tag o">문제의식</span></p>
       <p style="margin-top:10px">지속적인 문제 제기에도 공노총의 대응과 지원은 충분하지 않았다는 판단입니다. 국가직과 지방직의 격차가 오히려 확대되는 상황이라고 봅니다.</p></div>
@@ -433,18 +486,18 @@ details[open]>summary::after{content:"\2212"}
     <span class="num">07</span>
     <h2 id="t07" class="reveal">국공노는 내부에서 해결을 시도했습니다</h2>
     <p class="lead reveal">탈퇴를 검토하기 전에 <em>공노총의 변화 가능성</em>을 먼저 모색했습니다.</p>
-    <ol class="tl">
-      <li class="reveal"><time>1단계</time><h3>국공노의 입장 및 검토 배경 전달</h3><p>노동환경 변화에 따른 국공노의 고민을 공유하고 향후 대응 방향과 비전을 요청했습니다.</p></li>
-      <li class="reveal"><time>2단계</time><h3>조직진단 TF</h3><p>주요 현안 해결 가능성과 발전 방향을 중심으로 민주노총·한국노총·공노총을 비교·검토했습니다.</p></li>
-      <li class="reveal"><time>3단계</time><h3>권한 위임</h3><p>TF 활동 종료 후 운영위원회에서 집행부에 연합단체 변경 관련 권한을 위임했습니다.</p></li>
+    <ol class="tl stg">
+      <li><time>1단계</time><h3>국공노의 입장 및 검토 배경 전달</h3><p>노동환경 변화에 따른 국공노의 고민을 공유하고 향후 대응 방향과 비전을 요청했습니다.</p></li>
+      <li><time>2단계</time><h3>조직진단 TF</h3><p>주요 현안 해결 가능성과 발전 방향을 중심으로 민주노총·한국노총·공노총을 비교·검토했습니다.</p></li>
+      <li><time>3단계</time><h3>권한 위임</h3><p>TF 활동 종료 후 운영위원회에서 집행부에 연합단체 변경 관련 권한을 위임했습니다.</p></li>
     </ol>
     <h3 class="sub">2026.10.29. 공노총 집행부 면담 및 이후 경과</h3>
     <p class="body reveal" style="margin-bottom:8px">공노총의 변화 가능성은 확인되었을까요?</p>
     <p class="body reveal" style="margin-bottom:8px;color:var(--text-primary);font-weight:600">양대 노총 중심으로 변화하는 노동환경에 대응하기 위해 조직 변화의 필요성을 전달하였으나, 공노총은 조직 변경이 어렵다는 입장을 밝혔습니다.</p>
-    <ul class="pl">
-      <li class="reveal"><span class="tag">국공노가 전한 내용</span><p>국가직 어려움 및 해결책 논의 요청, 양대 노총 중심 재편 대응 비전 요청, 조직 변경 요구 논의 요청</p></li>
-      <li class="reveal"><span class="tag gr">공노총의 답변</span><p><span class="ln">주요 현안 추진 경과를 설명했고,</span><span class="ln">소통·지원 부족을 일부 인정했습니다.</span><span class="ln g">추가 논의 요구에 위원장은</span><span class="ln">“재고 가능성이 없다”고 답변했습니다.</span></p></li>
-      <li class="reveal"><span class="tag o">후속 대응</span><p><span class="ln">11월 집행위원회에서 재차 요청했으나</span><span class="ln">답변이 없었습니다.</span><span class="ln g">국공노는 추가 대화 가능성을</span><span class="ln">열어 두고 있습니다.</span></p></li>
+    <ul class="pl stg">
+      <li><span class="tag">국공노가 전한 내용</span><p>국가직 어려움 및 해결책 논의 요청, 양대 노총 중심 재편 대응 비전 요청, 조직 변경 요구 논의 요청</p></li>
+      <li><span class="tag gr">공노총의 답변</span><p><span class="ln">주요 현안 추진 경과를 설명했고,</span><span class="ln">소통·지원 부족을 일부 인정했습니다.</span><span class="ln g">추가 논의 요구에 위원장은</span><span class="ln">“재고 가능성이 없다”고 답변했습니다.</span></p></li>
+      <li><span class="tag o">후속 대응</span><p><span class="ln">11월 집행위원회에서 재차 요청했으나</span><span class="ln">답변이 없었습니다.</span><span class="ln g">국공노는 추가 대화 가능성을</span><span class="ln">열어 두고 있습니다.</span></p></li>
     </ul>
     <p class="body reveal mt24">국공노는 사안의 중대성을 강조하며 추가 논의를 요청하였으나, 공노총의 조직 변화 가능성이 제한적이라는 답변에 따라 자체적인 대안 모색에 나섰습니다.</p>
   </div>
@@ -456,10 +509,10 @@ details[open]>summary::after{content:"\2212"}
     <span class="num">08</span>
     <h2 id="t08" class="reveal">왜 공노총 탈퇴가 필요하다고 보나요?</h2>
     <p class="lead reveal">집행부는 현 체제의 <em>세 가지 한계</em>를 판단하고 있습니다.</p>
-    <ol class="crit2">
-      <li class="reveal"><h3>국가직 현안 해결의 한계</h3><p>복지포인트·공제회·타임오프 등 국가직 핵심 현안의 격차 해소가 미흡하다고 봅니다.</p></li>
-      <li class="reveal"><h3>연합단체 역할의 한계</h3><p>국공노와 공노총의 대응 역량과 활동 범위가 유사해 상급단체를 통한 추가적인 조직적 지원에 한계가 있다는 판단입니다.</p></li>
-      <li class="reveal"><h3>변화 대응의 한계</h3><p>양대 노총 중심의 노동환경 변화에 대응하기 위한 조직 개편 방안을 논의하였으나, 구체적인 변화 방향을 마련하기에는 한계가 있었습니다.</p></li>
+    <ol class="crit2 stg">
+      <li><h3>국가직 현안 해결의 한계</h3><p>복지포인트·공제회·타임오프 등 국가직 핵심 현안의 격차 해소가 미흡하다고 봅니다.</p></li>
+      <li><h3>연합단체 역할의 한계</h3><p>국공노와 공노총의 대응 역량과 활동 범위가 유사해 상급단체를 통한 추가적인 조직적 지원에 한계가 있다는 판단입니다.</p></li>
+      <li><h3>변화 대응의 한계</h3><p>양대 노총 중심의 노동환경 변화에 대응하기 위한 조직 개편 방안을 논의하였으나, 구체적인 변화 방향을 마련하기에는 한계가 있었습니다.</p></li>
     </ol>
     <div class="delta reveal"><p><span class="tag o">집행부 의견</span></p><p style="margin-top:10px">현 체제의 한계를 벗어나기 위해 공노총 탈퇴를 적극 검토할 필요가 있다는 입장입니다.</p></div>
   </div>
@@ -472,21 +525,21 @@ details[open]>summary::after{content:"\2212"}
     <h2 id="t09" class="reveal">공노총을 탈퇴해도 국공노는 활동하나요?</h2>
     <p class="lead reveal">탈퇴는 활동 중단이나 <em>해체를 의미하지 않습니다.</em></p>
     <p class="body reveal">독립적인 노동조합으로서 역할을 지속합니다.</p>
-    <ol class="crit2">
-      <li class="reveal"><h3>대정부 교섭 지속</h3><p>국공노의 대정부 교섭 및 정책 활동을 지속 추진합니다.</p></li>
-      <li class="reveal"><h3>지부 중심의 조직 운영</h3><p>국공노와 각 지부의 조직체계를 유지하며 조합원 권익 보호와 부처별 현안 대응을 지속합니다.</p></li>
-      <li class="reveal"><h3>독자적 정책 활동</h3><p>정부·국회 및 노동단체와 협력하여 제도 개선과 공동 현안 해결을 추진합니다.</p></li>
+    <ol class="crit2 stg">
+      <li><h3>대정부 교섭 지속</h3><p>국공노의 대정부 교섭 및 정책 활동을 지속 추진합니다.</p></li>
+      <li><h3>지부 중심의 조직 운영</h3><p>국공노와 각 지부의 조직체계를 유지하며 조합원 권익 보호와 부처별 현안 대응을 지속합니다.</p></li>
+      <li><h3>독자적 정책 활동</h3><p>정부·국회 및 노동단체와 협력하여 제도 개선과 공동 현안 해결을 추진합니다.</p></li>
     </ol>
     <h3 class="sub">무엇이 유지되고, 무엇이 달라지나요?</h3>
-    <ul class="pl">
-      <li class="reveal"><span class="tag g">유지하는 방향</span><p>국공노 및 각 부처·기관 지부 / 조합원 자격 및 권익 보호 / 부처별 현안 대응</p></li>
-      <li class="reveal"><span class="tag o">달라지는 사항</span><p>공노총 소속 관계 및 분담금 / 연합단체 공동사업 참여 / 법률·교육 등 대체 지원체계 마련</p></li>
+    <ul class="pl stg">
+      <li><span class="tag g">유지하는 방향</span><p>국공노 및 각 부처·기관 지부 / 조합원 자격 및 권익 보호 / 부처별 현안 대응</p></li>
+      <li><span class="tag o">달라지는 사항</span><p>공노총 소속 관계 및 분담금 / 연합단체 공동사업 참여 / 법률·교육 등 대체 지원체계 마련</p></li>
     </ul>
     <h3 class="sub subb">연합단체 분담금을 지부 사업에 활용합니다</h3>
     <p class="body reveal">독립 운영 기간 중 재정 지원 방향입니다. 현재 공노총에 납부해 온 연합단체 분담금은 연 4.3억 원입니다.</p>
-    <ul class="pl">
-      <li class="reveal"><p class="hl">독립 운영 기간에 기존 연합단체 분담금에 해당하는 재원을 지부 사업운영을 위해 전액 지원 추진</p></li>
-      <li class="reveal"><p>조합원 권익 향상, 지부 현안 해결 및 조직사업에 활용</p></li>
+    <ul class="pl stg">
+      <li><p class="hl">독립 운영 기간에 기존 연합단체 분담금에 해당하는 재원을 지부 사업운영을 위해 전액 지원 추진</p></li>
+      <li><p>조합원 권익 향상, 지부 현안 해결 및 조직사업에 활용</p></li>
     </ul>
   </div>
 </section>
@@ -497,19 +550,19 @@ details[open]>summary::after{content:"\2212"}
     <span class="num">10</span>
     <h2 id="t10" class="reveal">새로운 연합단체는 충분한 협의와 협상을 통해 결정합니다</h2>
     <p class="lead reveal">독립 운영 기간은 <em>특정 연합단체 가입을 전제로 하지 않으며</em>, 국공노의 발전과 조합원의 권익 향상을 위한 최적의 대안을 모색하는 기간입니다.</p>
-    <ul class="pl">
-      <li class="reveal"><h3>한국노총</h3><p>기존 면담 내용을 토대로 조직 독자성·지원·의결권 등 구체적 조건을 협상합니다.</p></li>
-      <li class="reveal"><h3>공노총</h3><p>탈퇴 이후에도 현안별 협업 가능성을 열어 두고 변화와 협력 조건을 검토합니다.</p></li>
+    <ul class="pl stg">
+      <li><h3>한국노총</h3><p>기존 면담 내용을 토대로 조직 독자성·지원·의결권 등 구체적 조건을 협상합니다.</p></li>
+      <li><h3>공노총</h3><p>탈퇴 이후에도 현안별 협업 가능성을 열어 두고 변화와 협력 조건을 검토합니다.</p></li>
     </ul>
     <p class="body reveal mt24">협상 결과에 따라 연합단체 가입 또는 독립 운영 유지 여부를 검토합니다.</p>
 
     <h3 class="sub">기존 협의 경과 · 한국노총 면담</h3>
     <p class="small reveal">기존 검토에서는 민주노총 가입에 신중한 입장이었으나, 향후 협업·협상 가능성은 열어 둡니다.</p>
     <p class="yr">2026년</p>
-    <ol class="tl" style="margin-top:12px">
-      <li class="reveal"><time datetime="2026-11-02">11.2</time><h3>1차 면담</h3><p>국공노는 별도 연맹 설립 또는<br>2년 유예를 요청했습니다.<br>한국노총 측은 기존 공무원연맹 가입과<br>독자성 유지 방안을 제시했습니다.</p></li>
-      <li class="reveal"><time datetime="2026-11-10">11.10</time><h3>2차 면담</h3><p>한국노총 위원장 입장을 확인했습니다.<br>별도 연맹 설립은 어렵지만<br>국가직 현안에 대한 조직적 지원<br>의사를 표명했습니다.</p></li>
-      <li class="reveal"><time datetime="2026-11-16">11.16</time><h3>3차 면담</h3><p>국공노 조직·운영 방식 유지,<br>지부 위원장 권한 확보를 논의했습니다.<br>조합비·사무공간 등은<br>추가 협의 대상입니다.</p></li>
+    <ol class="tl stg" style="margin-top:12px">
+      <li><time datetime="2026-11-02">11.2</time><h3>1차 면담</h3><p>국공노는 별도 연맹 설립 또는<br>2년 유예를 요청했습니다.<br>한국노총 측은 기존 공무원연맹 가입과<br>독자성 유지 방안을 제시했습니다.</p></li>
+      <li><time datetime="2026-11-10">11.10</time><h3>2차 면담</h3><p>한국노총 위원장 입장을 확인했습니다.<br>별도 연맹 설립은 어렵지만<br>국가직 현안에 대한 조직적 지원<br>의사를 표명했습니다.</p></li>
+      <li><time datetime="2026-11-16">11.16</time><h3>3차 면담</h3><p>국공노 조직·운영 방식 유지,<br>지부 위원장 권한 확보를 논의했습니다.<br>조합비·사무공간 등은<br>추가 협의 대상입니다.</p></li>
     </ol>
     <p class="body reveal mt40">한국노총 가입은 검토 가능한 대안이며, 공노총 탈퇴 필요성과는 구분해 판단해야 합니다.</p>
 
@@ -550,11 +603,11 @@ details[open]>summary::after{content:"\2212"}
     <span class="num">11</span>
     <h2 id="t11" class="reveal">공노총 탈퇴, 무엇을 기준으로 판단해야 할까요?</h2>
     <p class="lead reveal">국공노의 미래와 조합원의 권익을 고려한 <em>네 가지 판단 기준</em>입니다.</p>
-    <ol class="crit2">
-      <li class="reveal"><h3>현안 해결</h3><p>현재 체제로 국가직 핵심 현안의 실질적 개선이 가능한가?</p></li>
-      <li class="reveal"><h3>조직 독자성</h3><p>국공노의 독자적 판단과 조직 운영을 보장할 수 있는가?</p></li>
-      <li class="reveal"><h3>재정 안정성</h3><p>연 4.3억 원의 분담금에 상응하는 역할과 지원이 있는가?</p></li>
-      <li class="reveal"><h3>조합원 혜택</h3><p>조합원과 지부에 실질적인 지원과 변화가 돌아오는가?</p></li>
+    <ol class="crit2 stg">
+      <li><h3>현안 해결</h3><p>현재 체제로 국가직 핵심 현안의 실질적 개선이 가능한가?</p></li>
+      <li><h3>조직 독자성</h3><p>국공노의 독자적 판단과 조직 운영을 보장할 수 있는가?</p></li>
+      <li><h3>재정 안정성</h3><p>연 4.3억 원의 분담금에 상응하는 역할과 지원이 있는가?</p></li>
+      <li><h3>조합원 혜택</h3><p>조합원과 지부에 실질적인 지원과 변화가 돌아오는가?</p></li>
     </ol>
     <p class="body reveal mt24">탈퇴 필요성을 먼저 판단하고, 향후 가입 여부는 구체적인 조건을 확인해 결정합니다.</p>
   </div>
@@ -567,7 +620,7 @@ details[open]>summary::after{content:"\2212"}
     <h2 id="t12" class="reveal">앞으로의 절차는 어떻게 되나요?</h2>
     <p class="lead reveal">탈퇴 판단과 향후 가입은 <em>구분합니다.</em></p>
     <p class="small reveal">집행부 제안: 탈퇴 판단 → 독립 운영 및 협상 → 최종 선택</p>
-    <ol class="steps reveal">
+    <ol class="steps stg">
       <li><h3>임시대의원대회</h3><p>12월 · 탈퇴 여부 논의</p></li>
       <li><h3>독립 운영·협상</h3><p>연합단체 협업·협상</p></li>
       <li><h3>대의원·조합원 안내</h3><p>협의 결과 및 쟁점 안내</p></li>
@@ -576,10 +629,10 @@ details[open]>summary::after{content:"\2212"}
 
     <h3 class="sub">지금 필요한 것은 공노총 체제의 재검토입니다</h3>
     <p class="body reveal">집행부는 특정 연합단체 가입보다 국가직의 권익과 국공노의 미래가 우선이라고 제안합니다. 공노총 탈퇴가 필요한 이유로 다음을 듭니다.</p>
-    <ol class="crit2">
-      <li class="reveal"><h3>현안 해결</h3><p>독자적 대정부 교섭과 공동 대응으로 국가직 현안을 추진합니다.</p></li>
-      <li class="reveal"><h3>조직적 자율성</h3><p>최적의 연합단체를 선택합니다.</p></li>
-      <li class="reveal"><h3>조합비의 실효성</h3><p>독립 운영 기간 중 기존 분담금의 지부 사업 지원을 추진합니다.</p></li>
+    <ol class="crit2 stg">
+      <li><h3>현안 해결</h3><p>독자적 대정부 교섭과 공동 대응으로 국가직 현안을 추진합니다.</p></li>
+      <li><h3>조직적 자율성</h3><p>최적의 연합단체를 선택합니다.</p></li>
+      <li><h3>조합비의 실효성</h3><p>독립 운영 기간 중 기존 분담금의 지부 사업 지원을 추진합니다.</p></li>
     </ol>
   </div>
 </section>
@@ -602,18 +655,18 @@ details[open]>summary::after{content:"\2212"}
       <button class="btn" id="shareBtn" type="button">이 자료 공유하기</button>
       <a class="btn alt" href="#top">맨 위로</a>
     </div>
-    <div class="sunrise" aria-hidden="true"><svg viewBox="0 0 600 340" preserveAspectRatio="xMidYMax slice" focusable="false">
+    <div class="sunrise trw"><svg class="sun-svg" aria-hidden="true" viewBox="0 0 600 340" preserveAspectRatio="xMidYMax slice" focusable="false">
 <defs>
 <linearGradient id="ss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B4F8E"/><stop offset=".6" stop-color="#4C8FD8"/><stop offset="1" stop-color="#F9C48C"/></linearGradient>
 <radialGradient id="sg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE2B8"/><stop offset=".5" stop-color="#F58220" stop-opacity=".55"/><stop offset="1" stop-color="#F58220" stop-opacity="0"/></radialGradient>
 </defs>
 <rect width="600" height="340" fill="url(#ss)"/>
-<circle cx="420" cy="262" r="120" fill="url(#sg)"/>
-<circle cx="420" cy="266" r="26" fill="#FFE9CC"/>
+<g class="sunpx"><circle cx="420" cy="262" r="120" fill="url(#sg)"/>
+<circle cx="420" cy="266" r="26" fill="#FFE9CC"/></g>
 <path d="M-20 340 L-20 270 C 80 230, 160 250, 250 262 S 400 290, 470 270 S 580 250, 620 262 L620 340 Z" fill="#2C6BB3" opacity=".9"/>
 <path d="M-20 340 L-20 300 C 90 276, 190 296, 290 300 S 470 306, 620 286 L620 340 Z" fill="#1A4E8F"/>
 <path d="M-20 340 L-20 322 C 120 308, 260 330, 400 322 S 560 312, 620 320 L620 340 Z" fill="#3CAF47" opacity=".85"/>
-</svg><p>국가직 공무원의 더 나은 내일<br>조합원의 더 나은 삶<br>그것이 모든 판단의 기준입니다.</p></div>
+</svg><p><span class="tr" style="--i:0">국가직 공무원의 더 나은 내일</span><span class="tr" style="--i:1">조합원의 더 나은 삶</span><span class="tr" style="--i:2">그것이 모든 판단의 기준입니다.</span></p></div>
   </div>
 </section>
 </main>
@@ -624,42 +677,154 @@ details[open]>summary::after{content:"\2212"}
 
 <script>
 (function(){
-  var d=document,w=window;
+  var d=document,w=window,h=d.documentElement;
+  w.__splu=1;
   function $(s){return d.querySelector(s)}
-  /* reveal */
-  var els=[].slice.call(d.querySelectorAll('.reveal,.bar'));
-  if('IntersectionObserver' in w){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
-    els.forEach(function(e){io.observe(e)});
-  }else{els.forEach(function(e){e.classList.add('in')})}
-  /* progress + totop */
-  var prog=$('#prog'),top=$('#toTop'),tick=false;
-  function upd(){
-    var h=d.documentElement,max=h.scrollHeight-h.clientHeight,y=w.pageYOffset||h.scrollTop;
-    prog.style.transform='scaleX('+(max>0?Math.min(1,y/max):0)+')';
-    top.classList.toggle('show',y>700);tick=false;
+  function all(s,r){return [].slice.call((r||d).querySelectorAll(s))}
+  var reduced=false;try{reduced=w.matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+
+  /* ---------- reveal / stagger / text reveal / graph / count ---------- */
+  function fmt(v,dec,sep){var s=dec?v.toFixed(dec):String(Math.round(v));return sep?s.replace(/\B(?=(\d{3})+(?!\d))/g,','):s}
+  function counts(el,delay){
+    all('[data-count]',el).forEach(function(c){
+      if(c._done)return;c._done=1;
+      var fin=c.textContent,to=parseFloat(c.getAttribute('data-count')),dec=+c.getAttribute('data-dec')||0,sep=c.hasAttribute('data-sep');
+      if(reduced||isNaN(to))return;
+      c.textContent=fmt(0,dec,sep);
+      var done=false;function end(){if(!done){done=true;c.textContent=fin}}
+      setTimeout(function(){
+        var t0=null,dur=800;
+        function step(ts){
+          if(done)return;if(t0===null)t0=ts;
+          var p=Math.min(1,(ts-t0)/dur),e=1-Math.pow(1-p,3);
+          c.textContent=fmt(to*e,dec,sep);
+          if(p<1)w.requestAnimationFrame(step);else end();
+        }
+        w.requestAnimationFrame(step);
+      },delay||0);
+      setTimeout(end,(delay||0)+1500);
+    });
   }
-  w.addEventListener('scroll',function(){if(!tick){tick=true;w.requestAnimationFrame(upd)}},{passive:true});
-  w.addEventListener('resize',upd);upd();
-  top.addEventListener('click',function(){w.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
-  /* menu */
+  function show(el,delay){
+    if(delay)el.style.setProperty('--d',delay+'ms');
+    el.classList.add('in');counts(el,delay);
+  }
+  var targets=all('.reveal,.bar,.trw,.stg>li,.hero-art');
+  if(reduced||!('IntersectionObserver' in w)){
+    targets.forEach(function(e){e.classList.add('in')});
+  }else{
+    var io=new IntersectionObserver(function(es){
+      var n=0;
+      es.forEach(function(e){
+        var t=e.target._bar||e.target;
+        if(e.isIntersecting){show(t,Math.min(n,5)*130);n++;io.unobserve(t)}
+        else if(e.boundingClientRect.top<0){show(t,0);io.unobserve(t)}
+      });
+    },{rootMargin:'0px 0px -8% 0px',threshold:.05});
+    targets.forEach(function(e){
+      if(e.classList.contains('bar')&&e.parentNode){var p=e.parentNode;p._bar=e;io.observe(p)}/* clip-path'd element can't intersect itself */
+      else io.observe(e);
+    });
+  }
+
+  /* ---------- scroll frame: progress + totop + parallax + scale + sticky ---------- */
+  var prog=$('#prog'),top=$('#toTop'),tick=false;
+  var heroArt=$('.hero-art'),pxs=all('.px'),sun=$('.sunrise'),sunSvg=$('.sun-svg'),sunG=$('.sunpx');
+  var stk=$('#stk'),stkIn=stk&&stk.querySelector('.stk-in'),lvs=all('.lv'),caps=all('.cap span'),stage=-1;
+  var vis={sun:false,stk:false,hero:true};
+  function clamp(v,a,b){return v<a?a:v>b?b:v}
+  function setStage(s){
+    if(s===stage)return;stage=s;
+    lvs.forEach(function(g){g.classList.toggle('on',(+g.getAttribute('data-s'))<=s)});
+    caps.forEach(function(c){c.classList.toggle('cur',(+c.getAttribute('data-s'))===s)});
+  }
+  function frame(){
+    tick=false;
+    var y=w.pageYOffset||h.scrollTop,max=h.scrollHeight-h.clientHeight,vh=h.clientHeight;
+    if(prog)prog.style.transform='scaleX('+(max>0?Math.min(1,y/max):0)+')';
+    if(top)top.classList.toggle('show',y>700);
+    if(reduced)return;
+    if(vis.hero&&y<1100&&heroArt){
+      var k=heroArt.clientHeight?460/heroArt.clientHeight:1.4;
+      var a=Math.min(y*.06,18)*k,b=Math.min(y*.11,24)*k,c=Math.min(y*.03,10)*k;
+      pxs.forEach(function(g){var m=g.getAttribute('data-px');g.setAttribute('transform','translate(0 '+(m==='a'?a:m==='b'?b:c).toFixed(1)+')')});
+    }
+    if(vis.sun&&sun&&sunSvg){
+      var r=sun.getBoundingClientRect(),p=clamp((vh-r.top)/(vh+r.height),0,1);
+      sunSvg.style.transform='scale('+(1+.07*p).toFixed(4)+')';
+      if(sunG)sunG.setAttribute('transform','translate(0 '+(-26*p).toFixed(1)+')');
+    }
+    if(vis.stk&&stk&&stkIn){
+      var sticky=false;try{sticky=/sticky/.test(w.getComputedStyle(stkIn).position)}catch(e){}
+      if(!sticky){setStage(4)}else{
+        var q=stk.getBoundingClientRect(),travel=q.height-stkIn.offsetHeight;
+        var pr=travel>0?clamp((72-q.top)/travel,0,1):1;
+        setStage(q.top>vh*.85?0:Math.min(4,Math.floor(pr*4)+1));
+      }
+    }
+  }
+  function req(){if(!tick){tick=true;w.requestAnimationFrame(frame)}}
+  w.addEventListener('scroll',req,{passive:true});
+  w.addEventListener('resize',req);
+  if('IntersectionObserver' in w&&!reduced){
+    var vo=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.target===sun)vis.sun=e.isIntersecting;
+        else if(e.target===stk)vis.stk=e.isIntersecting;
+        else if(e.target===heroArt)vis.hero=e.isIntersecting;
+      });req();
+    },{rootMargin:'120px 0px 120px 0px'});
+    [sun,stk,heroArt].forEach(function(e){if(e)vo.observe(e)});
+  }else{
+    lvs.forEach(function(g){g.classList.add('on')});
+  }
+  frame();
+  top&&top.addEventListener('click',function(){w.scrollTo({top:0,behavior:reduced?'auto':'smooth'})});
+
+  /* ---------- details: smooth open/close (falls back to native) ---------- */
+  if(!reduced&&Element.prototype.animate){
+    all('details').forEach(function(det){
+      var sum=det.querySelector('summary'),body=det.querySelector('.ans');
+      if(!sum||!body)return;
+      sum.addEventListener('click',function(e){
+        e.preventDefault();
+        if(det._a){det._a.cancel();det._a=null}
+        var ease='cubic-bezier(.22,.61,.36,1)',pb=w.getComputedStyle(body).paddingBottom;
+        body.style.overflow='hidden';
+        if(!det.open){
+          det.open=true;
+          var hh=body.offsetHeight;
+          det._a=body.animate([{height:'0px',paddingBottom:'0px',opacity:0},{height:hh+'px',paddingBottom:pb,opacity:1}],{duration:500,easing:ease});
+          det._a.onfinish=det._a.oncancel=function(){body.style.overflow='';det._a=null};
+        }else{
+          var h0=body.offsetHeight;
+          det._a=body.animate([{height:h0+'px',paddingBottom:pb,opacity:1},{height:'0px',paddingBottom:'0px',opacity:0}],{duration:400,easing:ease});
+          det._a.onfinish=function(){det.open=false;body.style.overflow='';det._a=null};
+          det._a.oncancel=function(){body.style.overflow='';det._a=null};
+        }
+      });
+    });
+  }
+
+  /* ---------- menu ---------- */
   var menu=$('#menu'),mb=$('#menuBtn'),mc=$('#menuClose');
   function openM(){menu.hidden=false;menu.classList.add('open');mb.setAttribute('aria-expanded','true');d.body.style.overflow='hidden';mc.focus()}
   function closeM(){menu.classList.remove('open');menu.hidden=true;mb.setAttribute('aria-expanded','false');d.body.style.overflow='';mb.focus()}
   mb.addEventListener('click',openM);mc.addEventListener('click',closeM);
   d.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('open'))closeM()});
-  [].forEach.call(menu.querySelectorAll('a'),function(a){a.addEventListener('click',function(){menu.classList.remove('open');menu.hidden=true;mb.setAttribute('aria-expanded','false');d.body.style.overflow=''})});
-  /* share */
+  all('a',menu).forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open');menu.hidden=true;mb.setAttribute('aria-expanded','false');d.body.style.overflow=''})});
+
+  /* ---------- share ---------- */
   var toast=$('#toast'),tt;
   function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show')},2400)}
   function copy(u){
+    function fb(){var t=d.createElement('textarea');t.value=u;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';d.body.appendChild(t);t.select();var ok=false;try{ok=d.execCommand('copy')}catch(e){}d.body.removeChild(t);say(ok?'주소를 복사했습니다.':'주소를 길게 눌러 직접 복사해 주세요.')}
     if(navigator.clipboard&&w.isSecureContext){return navigator.clipboard.writeText(u).then(function(){say('주소를 복사했습니다.')},fb)}
     fb();
-    function fb(){var t=d.createElement('textarea');t.value=u;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';d.body.appendChild(t);t.select();var ok=false;try{ok=d.execCommand('copy')}catch(e){}d.body.removeChild(t);say(ok?'주소를 복사했습니다.':'주소를 길게 눌러 직접 복사해 주세요.')}
   }
   $('#shareBtn').addEventListener('click',function(){
     var u=w.location.href.split('#')[0];
-    if(navigator.share){navigator.share({title:d.title,text:'연합단체 변경 이야기 VOL.01',url:u}).catch(function(){})}else{copy(u)}
+    if(navigator.share){navigator.share({title:d.title,text:'임시대의원대회 설명자료',url:u}).catch(function(){})}else{copy(u)}
   });
 })();
 </script>
