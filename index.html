@@ -229,13 +229,13 @@ details[open]>summary::after{content:"\2212"}
 .pub dd{margin-left:6.5em}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
 .btn{min-height:48px;padding:0 22px;border-radius:99px;border:0;font:inherit;font-weight:700;font-size:16px;cursor:pointer;background:var(--slu-blue);color:#fff;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;letter-spacing:-.01em}
-.btn.sub{background:var(--bg-secondary);color:var(--text-primary)}
+.btn.alt{background:var(--bg-secondary);color:var(--text-primary)}
 .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--text-primary);color:#fff;padding:12px 18px;border-radius:12px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;max-width:calc(100% - 32px)}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .totop{position:fixed;right:16px;bottom:20px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(29,29,31,.88);color:#fff;display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:50}
 .totop.show{opacity:1;pointer-events:auto}
 
-#s15{padding-bottom:0}
+#s13{padding-bottom:0}
 @media (max-width:359px){:root{--gutter:16px}body{font-size:16px}.bar>div{padding:0 10px;font-size:15px}.bar>div small{display:none}.menu ol a,.toc a{font-size:16px}}
 @media (min-width:700px){:root{--gutter:32px}body{font-size:18px}.sec{padding-top:128px;padding-bottom:128px}}
 @media (prefers-reduced-motion:reduce){
@@ -276,6 +276,12 @@ details[open]>summary::after{content:"\2212"}
 .endlogo{padding:56px var(--gutter) 64px;background:#fff;text-align:left}
 .endlogo img{width:min(280px,72%);height:auto;margin:0 auto;display:block}
 .big{margin-top:40px}
+.sub.subl{font-size:19px;color:var(--text-secondary)}
+.ln{display:block;white-space:nowrap;font-size:clamp(14px,4.4vw,16.5px)}.ln.g{margin-top:10px}
+.pl li>p.hl{font-size:19px;font-weight:800;color:var(--slu-blue);line-height:1.55;letter-spacing:-.025em;text-wrap:balance}
+.subb{font-size:20px;color:var(--slu-blue);font-weight:800;letter-spacing:-.03em;margin-top:64px}
+.pl p,.tl p,.crit2 p{text-wrap:pretty}
+.sunrise p{font-size:clamp(20px,5.6vw,26px)!important;text-wrap:balance}
 .sub+.cmp{margin-top:0}
 @media (min-width:700px){.endlogo img{width:320px}}
 </style>
@@ -298,7 +304,7 @@ details[open]>summary::after{content:"\2212"}
     <div class="menu-top"><p>목차</p>
       <button class="iconbtn" id="menuClose" type="button" aria-label="목차 닫기"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
-    <ol><li><a href="#s02"><span>02</span>이번 대의원대회에서는 무엇을 결정하나요?</a></li><li><a href="#s03"><span>03</span>국공노는 어떻게 시작되었나요?</a></li><li><a href="#s04"><span>04</span>연합단체란 무엇인가요?</a></li><li><a href="#s05"><span>05</span>매년 4.3억 원, 그만큼의 역할을 하고 있나요?</a></li><li><a href="#s06"><span>06</span>국가직의 숙제는 왜 여전히 남아 있나요?</a></li><li><a href="#s07"><span>07</span>국공노는 내부에서 해결을 시도했습니다</a></li><li><a href="#s08"><span>08</span>왜 공노총 탈퇴가 필요하다고 보나요?</a></li><li><a href="#s09"><span>09</span>현 체제 유지와 탈퇴, 무엇이 다른가요?</a></li><li><a href="#s10"><span>10</span>공노총을 탈퇴해도 국공노는 활동하나요?</a></li><li><a href="#s11"><span>11</span>새로운 연합단체는 협업과 협상으로 선택합니다</a></li><li><a href="#s12"><span>12</span>공노총에 계속 남는 것이 최선일까요?</a></li><li><a href="#s13"><span>13</span>아직 정해지지 않은 것은?</a></li><li><a href="#s14"><span>14</span>앞으로의 절차는 어떻게 되나요?</a></li><li><a href="#s15"><span>15</span>더 알아보기</a></li></ol>
+    <ol><li><a href="#s02"><span>02</span>이번 대의원대회에서는 무엇을 결정하나요?</a></li><li><a href="#s03"><span>03</span>국공노는 어떻게 시작되었나요?</a></li><li><a href="#s04"><span>04</span>연합단체란 무엇인가요?</a></li><li><a href="#s05"><span>05</span>매년 4.3억 원, 그만큼의 역할을 하고 있나요?</a></li><li><a href="#s06"><span>06</span>국가직의 숙제는 왜 여전히 남아 있나요?</a></li><li><a href="#s07"><span>07</span>국공노는 내부에서 해결을 시도했습니다</a></li><li><a href="#s08"><span>08</span>왜 공노총 탈퇴가 필요하다고 보나요?</a></li><li><a href="#s09"><span>09</span>공노총을 탈퇴해도 국공노는 활동하나요?</a></li><li><a href="#s10"><span>10</span>새로운 연합단체는 충분한 협의와 협상을 통해 결정합니다</a></li><li><a href="#s11"><span>11</span>공노총 탈퇴, 무엇을 기준으로 판단해야 할까요?</a></li><li><a href="#s12"><span>12</span>앞으로의 절차는 어떻게 되나요?</a></li><li><a href="#s13"><span>13</span>더 알아보기</a></li></ol>
   </div>
 </nav>
 
@@ -310,7 +316,6 @@ details[open]>summary::after{content:"\2212"}
     <p class="kicker reveal">임시대의원대회 설명자료</p>
     <h1 id="t01" class="reveal">국공노, 왜 지금<em>공노총 탈퇴를 검토해야 하는가?</em></h1>
     <p class="body reveal">국가직 현안 해결을 위한 연합단체 역할의 재점검</p>
-    <p class="meta reveal"><span>2026년 12월</span><span>읽는 시간 약 5~6분</span></p>
   </div>
   <div class="hero-art" aria-hidden="true">
     <svg viewBox="0 0 800 460" preserveAspectRatio="none" focusable="false">
@@ -341,13 +346,13 @@ details[open]>summary::after{content:"\2212"}
     <h2 id="t02" class="reveal">이번 대의원대회에서는 무엇을 결정하나요?</h2>
     <p class="lead reveal">이번에는 <em>공노총 탈퇴 여부</em>를 판단합니다.</p>
     <ul class="pl mt40">
-      <li class="reveal"><span class="tag">이번에 결정</span><h3>공노총 탈퇴 여부</h3><p>현재 연합체계의 유지 여부를 판단합니다.</p></li>
+      <li class="reveal"><span class="tag">이번에 결정</span><h3 style="color:var(--slu-blue)">공노총 탈퇴 여부</h3><p>현재 연합체계의 유지 여부를 판단합니다.</p></li>
       <li class="reveal"><span class="tag gr">향후 결정</span><h3>탈퇴 가결 시 독립 운영 및 협상</h3><p>협의 결과에 따라 가입 여부는 별도로 의결합니다.</p></li>
     </ul>
     <p class="notice strong reveal"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2062AF" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span><strong>이번 안건은 특정 연합단체 가입을 결정하는 안건이 아닙니다.</strong></span></p>
     <nav class="toc reveal" aria-label="본문 목차">
       <h3>목차</h3>
-      <ol><li><a href="#s03"><span>03</span>국공노는 어떻게 시작되었나요?</a></li><li><a href="#s04"><span>04</span>연합단체란 무엇인가요?</a></li><li><a href="#s05"><span>05</span>매년 4.3억 원, 그만큼의 역할을 하고 있나요?</a></li><li><a href="#s06"><span>06</span>국가직의 숙제는 왜 여전히 남아 있나요?</a></li><li><a href="#s07"><span>07</span>국공노는 내부에서 해결을 시도했습니다</a></li><li><a href="#s08"><span>08</span>왜 공노총 탈퇴가 필요하다고 보나요?</a></li><li><a href="#s09"><span>09</span>현 체제 유지와 탈퇴, 무엇이 다른가요?</a></li><li><a href="#s10"><span>10</span>공노총을 탈퇴해도 국공노는 활동하나요?</a></li><li><a href="#s11"><span>11</span>새로운 연합단체는 협업과 협상으로 선택합니다</a></li><li><a href="#s12"><span>12</span>공노총에 계속 남는 것이 최선일까요?</a></li><li><a href="#s13"><span>13</span>아직 정해지지 않은 것은?</a></li><li><a href="#s14"><span>14</span>앞으로의 절차는 어떻게 되나요?</a></li><li><a href="#s15"><span>15</span>더 알아보기</a></li></ol>
+      <ol><li><a href="#s03"><span>03</span>국공노는 어떻게 시작되었나요?</a></li><li><a href="#s04"><span>04</span>연합단체란 무엇인가요?</a></li><li><a href="#s05"><span>05</span>매년 4.3억 원, 그만큼의 역할을 하고 있나요?</a></li><li><a href="#s06"><span>06</span>국가직의 숙제는 왜 여전히 남아 있나요?</a></li><li><a href="#s07"><span>07</span>국공노는 내부에서 해결을 시도했습니다</a></li><li><a href="#s08"><span>08</span>왜 공노총 탈퇴가 필요하다고 보나요?</a></li><li><a href="#s09"><span>09</span>공노총을 탈퇴해도 국공노는 활동하나요?</a></li><li><a href="#s10"><span>10</span>새로운 연합단체는 충분한 협의와 협상을 통해 결정합니다</a></li><li><a href="#s11"><span>11</span>공노총 탈퇴, 무엇을 기준으로 판단해야 할까요?</a></li><li><a href="#s12"><span>12</span>앞으로의 절차는 어떻게 되나요?</a></li><li><a href="#s13"><span>13</span>더 알아보기</a></li></ol>
     </nav>
   </div>
 </section>
@@ -376,14 +381,7 @@ details[open]>summary::after{content:"\2212"}
     <span class="num">04</span>
     <h2 id="t04" class="reveal">연합단체란 무엇인가요?</h2>
     <p class="lead reveal">연합단체는 개별 노동조합의 <em>한계를 넘어서는 역할</em>을 해야 합니다.</p>
-    <figure class="fig reveal"><svg viewBox="0 0 348 200" role="img" aria-labelledby="fdT fdD"><title id="fdT">연합단체의 구조</title><desc id="fdD">연합단체는 A 노조, B 노조, C 노조 등 개별 노동조합의 연합입니다.</desc>
-<circle cx="7" cy="18" r="7" fill="#2062AF"/><text x="26" y="24" font-size="19" font-weight="800" fill="#2062AF" letter-spacing="-0.4">연합단체</text><text x="112" y="24" font-size="14" font-weight="500" fill="#515154" letter-spacing="-0.4">(노동조합의 연합)</text>
-<path d="M7 18 V158" stroke="#B8C6D8" stroke-width="2"/>
-<path d="M7 66 H32 M7 112 H32 M7 158 H32" stroke="#B8C6D8" stroke-width="2"/>
-<circle cx="38" cy="66" r="5" fill="#9AA3AE"/><text x="54" y="72" font-size="18" font-weight="700" fill="#1D1D1F" letter-spacing="-0.4">A 노조</text>
-<circle cx="38" cy="112" r="5" fill="#9AA3AE"/><text x="54" y="118" font-size="18" font-weight="700" fill="#1D1D1F" letter-spacing="-0.4">B 노조</text>
-<circle cx="38" cy="158" r="5" fill="#9AA3AE"/><text x="54" y="164" font-size="18" font-weight="700" fill="#1D1D1F" letter-spacing="-0.4">C 노조</text>
-</svg></figure>
+    <figure class="fig reveal"><svg viewBox="0 0 348 290" role="img" aria-labelledby="fdT fdD"><title id="fdT">연합단체 조직도</title><desc id="fdD">연합단체 아래에 A·B·C 노조가 있고, 각 노조 아래에 지부, 그 아래에 조합원이 있습니다.</desc><path d="M174 52 V92 M58 92 H290" stroke="#B8C6D8" stroke-width="2" fill="none"/><path d="M58 92 V112 M58 148 V178 M58 214 V244" stroke="#B8C6D8" stroke-width="2" fill="none"/><path d="M174 92 V112 M174 148 V178 M174 214 V244" stroke="#B8C6D8" stroke-width="2" fill="none"/><path d="M290 92 V112 M290 148 V178 M290 214 V244" stroke="#B8C6D8" stroke-width="2" fill="none"/><rect x="99.0" y="8.0" width="150" height="44" rx="22.0" fill="#2062AF"/><text x="174" y="35.5" text-anchor="middle" font-size="19" font-weight="800" fill="#fff" letter-spacing="-0.3">연합단체</text><rect x="10.0" y="112.0" width="96" height="36" rx="18.0" fill="#EDF3FA"/><text x="58" y="135.5" text-anchor="middle" font-size="16" font-weight="800" fill="#2062AF" letter-spacing="-0.3">A 노조</text><rect x="10.0" y="178.0" width="96" height="36" rx="18.0" fill="#DCE8F5"/><text x="58" y="201.5" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1D1F" letter-spacing="-0.3">a 지부</text><rect x="10.0" y="244.0" width="96" height="36" rx="18.0" fill="#F0F0F3"/><text x="58" y="267.5" text-anchor="middle" font-size="16" font-weight="700" fill="#515154" letter-spacing="-0.3">조합원</text><rect x="126.0" y="112.0" width="96" height="36" rx="18.0" fill="#EDF3FA"/><text x="174" y="135.5" text-anchor="middle" font-size="16" font-weight="800" fill="#2062AF" letter-spacing="-0.3">B 노조</text><rect x="126.0" y="178.0" width="96" height="36" rx="18.0" fill="#DCE8F5"/><text x="174" y="201.5" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1D1F" letter-spacing="-0.3">b 지부</text><rect x="126.0" y="244.0" width="96" height="36" rx="18.0" fill="#F0F0F3"/><text x="174" y="267.5" text-anchor="middle" font-size="16" font-weight="700" fill="#515154" letter-spacing="-0.3">조합원</text><rect x="242.0" y="112.0" width="96" height="36" rx="18.0" fill="#EDF3FA"/><text x="290" y="135.5" text-anchor="middle" font-size="16" font-weight="800" fill="#2062AF" letter-spacing="-0.3">C 노조</text><rect x="242.0" y="178.0" width="96" height="36" rx="18.0" fill="#DCE8F5"/><text x="290" y="201.5" text-anchor="middle" font-size="16" font-weight="700" fill="#1D1D1F" letter-spacing="-0.3">c 지부</text><rect x="242.0" y="244.0" width="96" height="36" rx="18.0" fill="#F0F0F3"/><text x="290" y="267.5" text-anchor="middle" font-size="16" font-weight="700" fill="#515154" letter-spacing="-0.3">조합원</text></svg><figcaption class="small" style="margin-top:14px">연합단체 → 노조 → 지부 → 조합원</figcaption></figure>
     <h3 class="sub">연합단체의 역할</h3>
     <ul class="pl">
       <li class="reveal"><p>정부와 협상할 때 공동의 목소리 전달</p></li>
@@ -407,7 +405,7 @@ details[open]>summary::after{content:"\2212"}
       <p class="legend" aria-label="범례"><span><i style="background:var(--slu-blue)"></i>공노총</span><span><i style="background:var(--chart-secondary)"></i>국공노</span></p>
     </div>
     <p class="big reveal">연 4.3억<small>원</small></p>
-    <p class="small reveal">국공노가 공노총에 납부하는 연간 금액</p>
+    <p class="reveal" style="font-size:18px;line-height:1.55;color:var(--text-secondary);font-weight:600">국공노가 공노총에 납부하는 연간 금액</p>
     <p class="lead reveal mt40" style="font-size:clamp(19px,5vw,22px)">우리가 내는 조합비는 국가직 현안 해결을 위해 충분히 활용되고 있을까요?</p>
   </div>
 </section>
@@ -417,14 +415,14 @@ details[open]>summary::after{content:"\2212"}
   <div class="wrap">
     <span class="num">06</span>
     <h2 id="t06" class="reveal">국가직의 숙제는 왜 여전히 남아 있나요?</h2>
-    <p class="lead reveal">국가직·지방직 간 격차와 부처별 현안은 <em>연합단체의 실질적 대응</em>을 요구합니다.</p>
+    <p class="lead reveal">국가직·지방직 간 격차와 부처별 현안은 <em>연합단체의 실질적 대응</em>이 필요합니다.</p>
     <ul class="pts mt40">
       <li class="reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><h3>근무시간면제제도</h3><p>국가직에 실효성 있게 적용되도록 제도 개선이 필요합니다.</p></div></li>
       <li class="reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span><div><h3>공제회</h3><p>국가직 공무원의 가입 기회 확대가 필요합니다.</p></div></li>
       <li class="reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg></span><div><h3>복지포인트</h3><p>국가직·지방직 간 복지 격차 해소가 필요합니다.</p></div></li>
-      <li class="reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></svg></span><div><h3>부처별 현안</h3><p>각 부처·기관의 고유한 문제와 공무직 노조와의 관계가 있습니다.</p></div></li>
+      <li class="reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></svg></span><div><h3>부처별 현안</h3><p>각 부처·기관의 특성에 따른 다양한 현안과 해결해야 할 과제가 있습니다.</p></div></li>
     </ul>
-    <div class="delta reveal"><p><span class="tag o">집행부의 문제의식</span></p>
+    <div class="delta reveal"><p><span class="tag o">문제의식</span></p>
       <p style="margin-top:10px">지속적인 문제 제기에도 공노총의 대응과 지원은 충분하지 않았다는 판단입니다. 국가직과 지방직의 격차가 오히려 확대되는 상황이라고 봅니다.</p></div>
   </div>
 </section>
@@ -436,18 +434,19 @@ details[open]>summary::after{content:"\2212"}
     <h2 id="t07" class="reveal">국공노는 내부에서 해결을 시도했습니다</h2>
     <p class="lead reveal">탈퇴를 검토하기 전에 <em>공노총의 변화 가능성</em>을 먼저 모색했습니다.</p>
     <ol class="tl">
-      <li class="reveal"><time>1단계</time><h3>조직 변경 요청</h3><p>공노총에 양대 노총으로의 조직 변경 검토를 요청했습니다.</p></li>
-      <li class="reveal"><time>2단계</time><h3>조직진단 TF</h3><p>공노총 거절 이후 민주노총·한국노총·공노총을 대상으로 해결 가능성을 검토했습니다.</p></li>
+      <li class="reveal"><time>1단계</time><h3>국공노의 입장 및 검토 배경 전달</h3><p>노동환경 변화에 따른 국공노의 고민을 공유하고 향후 대응 방향과 비전을 요청했습니다.</p></li>
+      <li class="reveal"><time>2단계</time><h3>조직진단 TF</h3><p>주요 현안 해결 가능성과 발전 방향을 중심으로 민주노총·한국노총·공노총을 비교·검토했습니다.</p></li>
       <li class="reveal"><time>3단계</time><h3>권한 위임</h3><p>TF 활동 종료 후 운영위원회에서 집행부에 연합단체 변경 관련 권한을 위임했습니다.</p></li>
     </ol>
     <h3 class="sub">2026.10.29. 공노총 집행부 면담 및 이후 경과</h3>
     <p class="body reveal" style="margin-bottom:8px">공노총의 변화 가능성은 확인되었을까요?</p>
+    <p class="body reveal" style="margin-bottom:8px;color:var(--text-primary);font-weight:600">양대 노총 중심으로 변화하는 노동환경에 대응하기 위해 조직 변화의 필요성을 전달하였으나, 공노총은 조직 변경이 어렵다는 입장을 밝혔습니다.</p>
     <ul class="pl">
       <li class="reveal"><span class="tag">국공노가 전한 내용</span><p>국가직 어려움 및 해결책 논의 요청, 양대 노총 중심 재편 대응 비전 요청, 조직 변경 요구 논의 요청</p></li>
-      <li class="reveal"><span class="tag gr">공노총의 답변</span><p>주요 현안 추진 경과를 설명했고, 소통·지원 부족을 일부 인정했습니다. 추가 논의 요구에 위원장은 “재고 가능성이 없다”고 답변했습니다.</p></li>
-      <li class="reveal"><span class="tag o">후속 대응</span><p>11월 집행위원회에서 재차 요청했으나 답변이 없었습니다(기존 자료 기준). 국공노는 추가 대화 가능성을 열어 두고 있습니다.</p></li>
+      <li class="reveal"><span class="tag gr">공노총의 답변</span><p><span class="ln">주요 현안 추진 경과를 설명했고,</span><span class="ln">소통·지원 부족을 일부 인정했습니다.</span><span class="ln g">추가 논의 요구에 위원장은</span><span class="ln">“재고 가능성이 없다”고 답변했습니다.</span></p></li>
+      <li class="reveal"><span class="tag o">후속 대응</span><p><span class="ln">11월 집행위원회에서 재차 요청했으나</span><span class="ln">답변이 없었습니다.</span><span class="ln g">국공노는 추가 대화 가능성을</span><span class="ln">열어 두고 있습니다.</span></p></li>
     </ul>
-    <p class="body reveal mt24">공노총의 조직 변경 거절 이후 국공노가 자체적으로 대안을 모색하게 되었습니다.</p>
+    <p class="body reveal mt24">국공노는 사안의 중대성을 강조하며 추가 논의를 요청하였으나, 공노총의 조직 변화 가능성이 제한적이라는 답변에 따라 자체적인 대안 모색에 나섰습니다.</p>
   </div>
 </section>
 
@@ -458,9 +457,9 @@ details[open]>summary::after{content:"\2212"}
     <h2 id="t08" class="reveal">왜 공노총 탈퇴가 필요하다고 보나요?</h2>
     <p class="lead reveal">집행부는 현 체제의 <em>세 가지 한계</em>를 판단하고 있습니다.</p>
     <ol class="crit2">
-      <li class="reveal"><h3>국가직 현안 해결의 한계</h3><p>타임오프·공제회·복지포인트 등 국가직 핵심 현안의 격차 해소가 미흡하다고 봅니다.</p></li>
-      <li class="reveal"><h3>연합단체 역할의 한계</h3><p>국공노와 공노총의 대응 범위가 유사해 추가적인 조직적 지원이 부족하다는 판단입니다.</p></li>
-      <li class="reveal"><h3>변화 대응의 한계</h3><p>양대 노총 중심의 환경 변화에 대응할 조직 개편 요청을 공노총이 수용하지 않았습니다.</p></li>
+      <li class="reveal"><h3>국가직 현안 해결의 한계</h3><p>복지포인트·공제회·타임오프 등 국가직 핵심 현안의 격차 해소가 미흡하다고 봅니다.</p></li>
+      <li class="reveal"><h3>연합단체 역할의 한계</h3><p>국공노와 공노총의 대응 역량과 활동 범위가 유사해 상급단체를 통한 추가적인 조직적 지원에 한계가 있다는 판단입니다.</p></li>
+      <li class="reveal"><h3>변화 대응의 한계</h3><p>양대 노총 중심의 노동환경 변화에 대응하기 위한 조직 개편 방안을 논의하였으나, 구체적인 변화 방향을 마련하기에는 한계가 있었습니다.</p></li>
     </ol>
     <div class="delta reveal"><p><span class="tag o">집행부 의견</span></p><p style="margin-top:10px">현 체제의 한계를 벗어나기 위해 공노총 탈퇴를 적극 검토할 필요가 있다는 입장입니다.</p></div>
   </div>
@@ -470,33 +469,11 @@ details[open]>summary::after{content:"\2212"}
 <section class="sec gray" id="s09" aria-labelledby="t09">
   <div class="wrap">
     <span class="num">09</span>
-    <h2 id="t09" class="reveal">현 체제 유지와 탈퇴, 무엇이 다른가요?</h2>
-    <p class="lead reveal"><em>기대효과와 함께 운영상 과제도</em> 비교해야 합니다.</p>
-    <h3 class="sub">공노총 체제 유지</h3>
-    <ul class="pl">
-      <li class="reveal"><p>기존 공동 대응 및 지원체계 유지</p></li>
-      <li class="reveal"><p>연간 약 4.3억 원 분담금 납부</p></li>
-      <li class="reveal"><p>국가직 현안 개선 요구 지속</p></li>
-    </ul>
-    <h3 class="sub">탈퇴 후 독립 운영</h3>
-    <ul class="pl">
-      <li class="reveal"><p>국가직 중심 대응 및 협력 확대 추진</p></li>
-      <li class="reveal"><p>기존 분담금의 지부 지원 추진</p></li>
-      <li class="reveal"><p>지원 공백 및 추가 운영비용 검토 <span class="tag o">운영상 과제</span></p></li>
-    </ul>
-    <p class="body reveal mt24">어떤 체계가 국가직 공무원의 권익 향상에 더 효과적인지 판단합니다.</p>
-  </div>
-</section>
-
-<!-- 10 탈퇴 이후 -->
-<section class="sec" id="s10" aria-labelledby="t10">
-  <div class="wrap">
-    <span class="num">10</span>
-    <h2 id="t10" class="reveal">공노총을 탈퇴해도 국공노는 활동하나요?</h2>
+    <h2 id="t09" class="reveal">공노총을 탈퇴해도 국공노는 활동하나요?</h2>
     <p class="lead reveal">탈퇴는 활동 중단이나 <em>해체를 의미하지 않습니다.</em></p>
-    <p class="body reveal">독립 운영 기간에도 독립적인 노동조합으로서 역할을 지속합니다.</p>
+    <p class="body reveal">독립적인 노동조합으로서 역할을 지속합니다.</p>
     <ol class="crit2">
-      <li class="reveal"><h3>대정부 교섭 지속</h3><p>국공노의 대정부 교섭 및 정책 활동을 지속 추진합니다. <span class="tag o">구체적 교섭권 범위는 확인 후 안내</span></p></li>
+      <li class="reveal"><h3>대정부 교섭 지속</h3><p>국공노의 대정부 교섭 및 정책 활동을 지속 추진합니다.</p></li>
       <li class="reveal"><h3>지부 중심의 조직 운영</h3><p>국공노와 각 지부의 조직체계를 유지하며 조합원 권익 보호와 부처별 현안 대응을 지속합니다.</p></li>
       <li class="reveal"><h3>독자적 정책 활동</h3><p>정부·국회 및 노동단체와 협력하여 제도 개선과 공동 현안 해결을 추진합니다.</p></li>
     </ol>
@@ -505,25 +482,22 @@ details[open]>summary::after{content:"\2212"}
       <li class="reveal"><span class="tag g">유지하는 방향</span><p>국공노 및 각 부처·기관 지부 / 조합원 자격 및 권익 보호 / 부처별 현안 대응</p></li>
       <li class="reveal"><span class="tag o">달라지는 사항</span><p>공노총 소속 관계 및 분담금 / 연합단체 공동사업 참여 / 법률·교육 등 대체 지원체계 마련</p></li>
     </ul>
-    <p class="small mt24 reveal">교섭권 및 기존 지원사업의 구체적 변경 사항은 확인 후 안내합니다.</p>
-    <h3 class="sub">연합단체 분담금을 지부 사업에 활용합니다</h3>
+    <h3 class="sub subb">연합단체 분담금을 지부 사업에 활용합니다</h3>
     <p class="body reveal">독립 운영 기간 중 재정 지원 방향입니다. 현재 공노총에 납부해 온 연합단체 분담금은 연 4.3억 원입니다.</p>
     <ul class="pl">
-      <li class="reveal"><p>독립 운영 기간에 기존 연합단체 분담금에 해당하는 재원을 지부 사업운영을 위해 <strong>전액 지원 추진</strong></p></li>
+      <li class="reveal"><p class="hl">독립 운영 기간에 기존 연합단체 분담금에 해당하는 재원을 지부 사업운영을 위해 전액 지원 추진</p></li>
       <li class="reveal"><p>조합원 권익 향상, 지부 현안 해결 및 조직사업에 활용</p></li>
     </ul>
-    <p class="small mt24 reveal"><span class="tag o">확정 아님</span>&nbsp; 세부 배분 기준과 지원 시기는 관련 규정 및 예산 절차에 따라 마련합니다.</p>
   </div>
 </section>
 
 <!-- 11 새 연합단체 -->
-<section class="sec gray" id="s11" aria-labelledby="t11">
+<section class="sec" id="s10" aria-labelledby="t10">
   <div class="wrap">
-    <span class="num">11</span>
-    <h2 id="t11" class="reveal">새로운 연합단체는 협업과 협상으로 선택합니다</h2>
-    <p class="lead reveal">독립 운영 기간은 <em>특정 연합단체 가입을 전제로 하지 않는</em> 검토 기간입니다.</p>
+    <span class="num">10</span>
+    <h2 id="t10" class="reveal">새로운 연합단체는 충분한 협의와 협상을 통해 결정합니다</h2>
+    <p class="lead reveal">독립 운영 기간은 <em>특정 연합단체 가입을 전제로 하지 않으며</em>, 국공노의 발전과 조합원의 권익 향상을 위한 최적의 대안을 모색하는 기간입니다.</p>
     <ul class="pl">
-      <li class="reveal"><h3>민주노총</h3><p>국가직 현안에 대한 공동 대응 가능성과 협력 조건을 검토합니다.</p></li>
       <li class="reveal"><h3>한국노총</h3><p>기존 면담 내용을 토대로 조직 독자성·지원·의결권 등 구체적 조건을 협상합니다.</p></li>
       <li class="reveal"><h3>공노총</h3><p>탈퇴 이후에도 현안별 협업 가능성을 열어 두고 변화와 협력 조건을 검토합니다.</p></li>
     </ul>
@@ -533,14 +507,13 @@ details[open]>summary::after{content:"\2212"}
     <p class="small reveal">기존 검토에서는 민주노총 가입에 신중한 입장이었으나, 향후 협업·협상 가능성은 열어 둡니다.</p>
     <p class="yr">2026년</p>
     <ol class="tl" style="margin-top:12px">
-      <li class="reveal"><time datetime="2026-11-02">11.2</time><h3>1차 면담</h3><p>국공노는 별도 연맹 설립 또는 2년 유예를 요청했습니다. 한국노총 측은 기존 공무원연맹 가입과 독자성 유지 방안을 제시했습니다.</p></li>
-      <li class="reveal"><time datetime="2026-11-10">11.10</time><h3>2차 면담</h3><p>한국노총 위원장 입장을 확인했습니다. 별도 연맹 설립은 어렵지만 국가직 현안에 대한 조직적 지원 의사를 표명했습니다.</p></li>
-      <li class="reveal"><time datetime="2026-11-16">11.16</time><h3>3차 면담</h3><p>국공노 조직·운영 방식 유지, 지부 위원장 권한 확보를 논의했습니다. 조합비·사무공간 등은 추가 협의 대상입니다.</p></li>
+      <li class="reveal"><time datetime="2026-11-02">11.2</time><h3>1차 면담</h3><p>국공노는 별도 연맹 설립 또는<br>2년 유예를 요청했습니다.<br>한국노총 측은 기존 공무원연맹 가입과<br>독자성 유지 방안을 제시했습니다.</p></li>
+      <li class="reveal"><time datetime="2026-11-10">11.10</time><h3>2차 면담</h3><p>한국노총 위원장 입장을 확인했습니다.<br>별도 연맹 설립은 어렵지만<br>국가직 현안에 대한 조직적 지원<br>의사를 표명했습니다.</p></li>
+      <li class="reveal"><time datetime="2026-11-16">11.16</time><h3>3차 면담</h3><p>국공노 조직·운영 방식 유지,<br>지부 위원장 권한 확보를 논의했습니다.<br>조합비·사무공간 등은<br>추가 협의 대상입니다.</p></li>
     </ol>
     <p class="body reveal mt40">한국노총 가입은 검토 가능한 대안이며, 공노총 탈퇴 필요성과는 구분해 판단해야 합니다.</p>
 
-    <h3 class="sub">새로운 협력체계에 요구할 것은?</h3>
-    <p class="small reveal" style="margin-bottom:14px"><span class="tag o">확정 아님</span>&nbsp; 협의 내용은 해결을 위한 추진 방향이며, 제도 개선이 확정된 것은 아닙니다.</p>
+    <h3 class="sub subl">새로운 협력체계에 요구할 것은?</h3>
     <details class="reveal" open>
       <summary>타임오프</summary>
       <div class="ans kv"><div><b>협의</b><span>2027년 제도에 국가직 적용 최우선 요구</span></div><div><b>기대</b><span>연합단체의 우선 과제로 반영</span></div><div><b>과제</b><span>실제 적용 범위와 제도 개선</span></div></div>
@@ -550,10 +523,10 @@ details[open]>summary::after{content:"\2212"}
       <div class="ans kv"><div><b>협의</b><span>국가직 가입 범위 확대 및 가입 후 공식 요구</span></div><div><b>기대</b><span>가입 기회 확대</span></div><div><b>과제</b><span>법령 개정과 연맹 내 의견 조율</span></div></div>
     </details>
     <details class="reveal">
-      <summary>공무직 노조와의 관계</summary>
-      <div class="ans kv"><div><b>협의</b><span>갈등 발생 시 연합단체 내 중재 및 협의</span></div><div><b>기대</b><span>연맹 간 협의·조정</span></div><div><b>과제</b><span>구체적인 중재 방안 마련</span></div></div>
+      <summary>보수 및 근무여건 개선</summary>
+      <div class="ans kv"><div><b>협의</b><span>보수·수당·인사·정년연장을 위한 공동 대응 방안</span></div><div><b>기대</b><span>대정부·대국회 협상력 강화 및 국가직 공무원 처우 개선</span></div><div><b>과제</b><span>국가직 특성을 반영한 정책 의제 발굴 및 제도 개선 추진</span></div></div>
     </details>
-    <h3 class="sub">부처별 현안에도 실질적 지원이 필요합니다</h3>
+    <h3 class="sub">한국노총과 논의한 부처별 현안 대응 방안</h3>
     <details class="reveal">
       <summary>선거관리위원회</summary>
       <div class="ans"><p>과도한 조사·책임 전가 등 조합원 보호 문제가 있습니다. 정부·여당과의 논의 창구 마련 및 정책대안을 검토합니다.</p></div>
@@ -567,15 +540,16 @@ details[open]>summary::after{content:"\2212"}
       <div class="ans"><p>기관 내 노조 관계 개선 및 조합원 처우 문제가 있습니다. 노총 내부 협의체 등을 통한 상생 방안을 마련합니다.</p></div>
     </details>
     <p class="body reveal mt24">각 지부의 현안을 공동 의제로 발굴하고 조직적 대응력을 활용하는 것이 핵심입니다.</p>
+    <p class="small reveal mt24">※ 위 내용은 한국노총과의 면담에서 논의된 일부 사례이며, 향후 협의를 통해 구체화할 사항입니다.</p>
   </div>
 </section>
 
 <!-- 12 판단 기준 -->
-<section class="sec" id="s12" aria-labelledby="t12">
+<section class="sec gray" id="s11" aria-labelledby="t11">
   <div class="wrap">
-    <span class="num">12</span>
-    <h2 id="t12" class="reveal">공노총에 계속 남는 것이 최선일까요?</h2>
-    <p class="lead reveal">현 체제 유지와 탈퇴를 판단할 <em>네 가지 기준</em>입니다.</p>
+    <span class="num">11</span>
+    <h2 id="t11" class="reveal">공노총 탈퇴, 무엇을 기준으로 판단해야 할까요?</h2>
+    <p class="lead reveal">국공노의 미래와 조합원의 권익을 고려한 <em>네 가지 판단 기준</em>입니다.</p>
     <ol class="crit2">
       <li class="reveal"><h3>현안 해결</h3><p>현재 체제로 국가직 핵심 현안의 실질적 개선이 가능한가?</p></li>
       <li class="reveal"><h3>조직 독자성</h3><p>국공노의 독자적 판단과 조직 운영을 보장할 수 있는가?</p></li>
@@ -587,47 +561,34 @@ details[open]>summary::after{content:"\2212"}
 </section>
 
 <!-- 13 미확정 -->
-<section class="sec gray" id="s13" aria-labelledby="t13">
+<section class="sec" id="s12" aria-labelledby="t12">
   <div class="wrap">
-    <span class="num">13</span>
-    <h2 id="t13" class="reveal">아직 정해지지 않은 것은?</h2>
-    <p class="lead reveal">아래 일곱 가지는 <em>확인과 협의가 더 필요</em>합니다.</p>
-    <ul class="todo mt40">
-      <li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 3" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/></svg><span><span class="sr">확인 필요: </span>구체적 교섭권 범위<small>확인 후 안내</small></span></li><li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 3" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/></svg><span><span class="sr">확인 필요: </span>기존 지원사업의 구체적 변경 사항<small>확인 후 안내</small></span></li><li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 3" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/></svg><span><span class="sr">확인 필요: </span>분담금 지부 지원의 세부 배분 기준과 지원 시기<small>관련 규정 및 예산 절차에 따라 마련</small></span></li><li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 3" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/></svg><span><span class="sr">확인 필요: </span>지원 공백 및 추가 운영비용<small>검토 중</small></span></li><li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 3" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/></svg><span><span class="sr">확인 필요: </span>타임오프·공제회 등 제도 개선<small>협의 중인 추진 방향이며 확정된 것이 아님</small></span></li><li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 3" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/></svg><span><span class="sr">확인 필요: </span>새 연합단체 가입 여부와 대상<small>협상 결과에 따라 별도 의결</small></span></li><li class="reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 3" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/></svg><span><span class="sr">확인 필요: </span>탈퇴 및 가입 안건의 상정·의결 방식<small>규약 및 관련 절차에 따라 확정</small></span></li>
-    </ul>
-  </div>
-</section>
-
-<!-- 14 절차 -->
-<section class="sec" id="s14" aria-labelledby="t14">
-  <div class="wrap">
-    <span class="num">14</span>
-    <h2 id="t14" class="reveal">앞으로의 절차는 어떻게 되나요?</h2>
+    <span class="num">12</span>
+    <h2 id="t12" class="reveal">앞으로의 절차는 어떻게 되나요?</h2>
     <p class="lead reveal">탈퇴 판단과 향후 가입은 <em>구분합니다.</em></p>
     <p class="small reveal">집행부 제안: 탈퇴 판단 → 독립 운영 및 협상 → 최종 선택</p>
     <ol class="steps reveal">
       <li><h3>임시대의원대회</h3><p>12월 · 탈퇴 여부 논의</p></li>
-      <li><h3>독립 운영·협상</h3><p>3개 단체 협업·협상</p></li>
+      <li><h3>독립 운영·협상</h3><p>연합단체 협업·협상</p></li>
       <li><h3>대의원·조합원 안내</h3><p>협의 결과 및 쟁점 안내</p></li>
       <li><h3>대의원대회</h3><p>새 연합단체 최종 의결</p></li>
     </ol>
-    <p class="small mt24 reveal"><span class="tag o">확정 아님</span>&nbsp; 탈퇴 및 가입의 안건 상정과 의결 방식은 규약 및 관련 절차에 따라 확정할 사항입니다.</p>
 
     <h3 class="sub">지금 필요한 것은 공노총 체제의 재검토입니다</h3>
     <p class="body reveal">집행부는 특정 연합단체 가입보다 국가직의 권익과 국공노의 미래가 우선이라고 제안합니다. 공노총 탈퇴가 필요한 이유로 다음을 듭니다.</p>
     <ol class="crit2">
       <li class="reveal"><h3>현안 해결</h3><p>독자적 대정부 교섭과 공동 대응으로 국가직 현안을 추진합니다.</p></li>
-      <li class="reveal"><h3>조직적 자율성</h3><p>세 단체와 협업·협상 후 최적의 연합단체를 선택합니다.</p></li>
+      <li class="reveal"><h3>조직적 자율성</h3><p>최적의 연합단체를 선택합니다.</p></li>
       <li class="reveal"><h3>조합비의 실효성</h3><p>독립 운영 기간 중 기존 분담금의 지부 사업 지원을 추진합니다.</p></li>
     </ol>
   </div>
 </section>
 
 <!-- 15 더 알아보기 -->
-<section class="sec gray" id="s15" aria-labelledby="t15">
+<section class="sec gray" id="s13" aria-labelledby="t13">
   <div class="wrap">
-    <span class="num">15</span>
-    <h2 id="t15" class="reveal">더 알아보기</h2>
+    <span class="num">13</span>
+    <h2 id="t13" class="reveal">더 알아보기</h2>
     <p class="lead reveal">공식 홈페이지에서 더 볼 수 있습니다.</p>
     <ul class="links mt40 reveal">
       <li><a href="https://splunion.org/" target="_blank" rel="noopener noreferrer"><div>국가공무원노동조합 공식 홈페이지<span>splunion.org</span></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg><span class="sr">새 창에서 열림</span></a></li>
@@ -639,7 +600,7 @@ details[open]>summary::after{content:"\2212"}
     </dl>
     <div class="actions reveal">
       <button class="btn" id="shareBtn" type="button">이 자료 공유하기</button>
-      <a class="btn sub" href="#top">맨 위로</a>
+      <a class="btn alt" href="#top">맨 위로</a>
     </div>
     <div class="sunrise" aria-hidden="true"><svg viewBox="0 0 600 340" preserveAspectRatio="xMidYMax slice" focusable="false">
 <defs>
@@ -652,7 +613,7 @@ details[open]>summary::after{content:"\2212"}
 <path d="M-20 340 L-20 270 C 80 230, 160 250, 250 262 S 400 290, 470 270 S 580 250, 620 262 L620 340 Z" fill="#2C6BB3" opacity=".9"/>
 <path d="M-20 340 L-20 300 C 90 276, 190 296, 290 300 S 470 306, 620 286 L620 340 Z" fill="#1A4E8F"/>
 <path d="M-20 340 L-20 322 C 120 308, 260 330, 400 322 S 560 312, 620 320 L620 340 Z" fill="#3CAF47" opacity=".85"/>
-</svg><p>모든 판단의 기준은<br>국가직 공무원의 권익과<br>조합원의 실익입니다.</p></div>
+</svg><p>국가직 공무원의 더 나은 내일<br>조합원의 더 나은 삶<br>그것이 모든 판단의 기준입니다.</p></div>
   </div>
 </section>
 </main>
