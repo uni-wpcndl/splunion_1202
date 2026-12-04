@@ -66,7 +66,9 @@
 #terms .org-column>small{font-weight:800;font-size:13px;line-height:1.5;margin:0 0 12px}
 #terms .org-upper{display:grid;grid-template-rows:38px 22px 38px;align-items:stretch}
 #terms .orgflow b{display:flex;align-items:center;justify-content:center;min-width:0;min-height:38px;padding:5px 3px;line-height:1.3;font-size:clamp(13px,3.7vw,16px);letter-spacing:-.035em;white-space:nowrap}
-#terms .orgflow .org-longline{grid-row:2/4;justify-self:center;width:1.5px;height:100%;background:#8798ad}
+#terms .org-column:first-child .org-upper{grid-template-rows:24px 50px 24px}
+#terms .org-column:first-child .org-upper>b{grid-row:2;font-size:clamp(15px,4.1vw,18px)}
+#terms .orgflow .org-longline{grid-row:3;justify-self:center;width:1.5px;height:100%;background:#8798ad}
 #terms .orgflow .org-inner-arrow,#terms .orgflow .org-connector{display:flex;align-items:center;justify-content:center;line-height:1;height:22px;font-size:16px;color:#8798ad}
 #terms .orgflow .org-connector{height:26px}
 #terms .org-preserved{border:1.5px dashed #6396cd;border-radius:10px;background:#f2f7fd;padding:9px 7px 8px}
